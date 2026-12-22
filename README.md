@@ -33,6 +33,7 @@ A curated list of awesome **well maintained** opensource voxel tools, libraries,
 > - 🏏 Prototype or Proof of Concept
 > - 🥪 Sandbox or Engine
 
+- [Metacube](https://github.com/metacube-games/metacube.games) 🎮<sup>C++, TypeScript, Go</sup><sub>MIT</sub> Multiplayer game that runs in the web browser, where all players dig the same persistent cube of 256×256×256 blocks. The chunk mesher is C++ compiled to WebAssembly. ([play](https://metacube.games/?utm_source=awesome-opensource-voxel))
 - [Minetest](https://www.minetest.net) 🥪<sup>C++</sup><sub>LGPL2</sub> Cross-platform voxel game engine with easy modding and game creation via Lua API.
 - [MineWeb](https://github.com/ian13456/mine.js) 🏏<sup>Typescript, Rust</sup><sub>MIT</sub> Multiplayer voxel engine that runs in the web browser.
 - [OpenSpades](https://openspades.yvt.jp) 🎮<sup>C++, AngelScript</sup><sub>GPL3</sub> Desktop multiplayer first-person shooter arena with both constructable and destructible blocks. It's a clone of [close-source free-online FPS arena](https://wikipedia.org/wiki/Ace_of_Spades_(video_game)) which discontinued in 2019. The server are [separated](https://piqueserver.org) and written in Python.
